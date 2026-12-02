@@ -34,11 +34,6 @@ export default function AboutPage() {
               convenience without visual noise: pieces that work in a contemporary apartment, a
               shared workspace, or a weekend bag.
             </p>
-            <p className="mt-4">
-              {company.address.street}
-              <br />
-              {company.address.city}, {company.address.state} {company.address.zip}
-            </p>
           </PageSection>
         </div>
 
